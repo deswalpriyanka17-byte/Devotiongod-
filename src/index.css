@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", "Noto Serif Devanagari", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", "Noto Serif Devanagari", -apple-system, BlinkMacSystemFont, sans-serif;
+
+  --color-paper: #FAF8F4;
+  --color-linen: #F2EDE4;
+  --color-stone-warm: #E5DDD0;
+  --color-ink: #1F1A17;
+  --color-ink-muted: #5C5248;
+  --color-accent: #8C4A15;
+  --color-accent-hover: #6E390F;
+  --color-slate-himalaya: #2C3539;
+}
+
+@layer base {
+  html {
+    background-color: #FAF8F4;
+    color: #1F1A17;
+    font-family: var(--font-sans);
+    text-rendering: optimizeLegibility;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-serif);
+    text-wrap: balance;
+  }
+}
+
+.lang-hi {
+  font-family: "Noto Serif Devanagari", "Cormorant Garamond", Georgia, serif;
+}
+
+.editorial-dropcap::first-letter {
+  font-family: "Cormorant Garamond", "Noto Serif Devanagari", Georgia, serif;
+  font-size: 3.4rem;
+  font-weight: 600;
+  line-height: 0.85;
+  float: left;
+  padding-right: 0.6rem;
+  padding-top: 0.25rem;
+  color: #8C4A15;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

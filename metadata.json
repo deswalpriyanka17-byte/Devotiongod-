@@ -1,0 +1,6 @@
+{
+  "name": "DevotionGod",
+  "description": "A bilingual sacred biography, teachings, eyewitness leelas, and ashram archive dedicated to Param Pujya Shri Neem Karoli Baba Maharaj Ji, curated by DevotionGod.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
